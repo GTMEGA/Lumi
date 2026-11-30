@@ -37,6 +37,7 @@ import static com.falsepattern.lib.mixin.IMixin.Side.COMMON;
 import static com.falsepattern.lumi.internal.mixin.plugin.TargetedMod.ARCHAIC_FIX;
 import static com.falsepattern.lumi.internal.mixin.plugin.TargetedMod.FASTCRAFT;
 import static com.falsepattern.lumi.internal.mixin.plugin.TargetedMod.JOURNEYMAP;
+import static com.falsepattern.lumi.internal.mixin.plugin.TargetedMod.ANGELICA;
 
 @RequiredArgsConstructor
 public enum Mixin implements IMixin {
@@ -56,7 +57,7 @@ public enum Mixin implements IMixin {
     // region Fixes & Optimizations
     common_ExtendedBlockStorageMixin(COMMON, always(), "ExtendedBlockStorageMixin"),
     common_NibbleArrayMixin(COMMON, always(), "NibbleArrayMixin"),
-    common_MixinLongHashMap(COMMON, avoid(ARCHAIC_FIX), "LongHashMapMixin"),
+    common_MixinLongHashMap(COMMON, avoid(ARCHAIC_FIX).and(avoid(ANGELICA)), "LongHashMapMixin"),
     // endregion
 
     // region LUMI Initialization

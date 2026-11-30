@@ -36,6 +36,7 @@ public enum TargetedMod implements ITargetedMod {
     ARCHAIC_FIX("ArchaicFix", false, startsWith("archaicfix-")),
     JOURNEYMAP("JourneyMap", false, startsWith("journeymap")),
     FASTCRAFT("FastCraft", false, startsWith("fastcraft")),
+    ANGELICA("Angelica", false, startsWith("angelica")),
     ;
 
     @Getter
